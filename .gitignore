@@ -15,3 +15,11 @@ wheels/
 # Runtime-generated data, not source
 logs/
 data/
+
+# Local plist file 
+com.python.siri.llm.plist
+
+# Others
+*old*
+*copy*
+uv.lock

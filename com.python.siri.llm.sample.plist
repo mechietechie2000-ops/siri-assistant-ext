@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.python.siri.llm</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/$USERNAME/.local/bin/uv</string>
+        <string>run</string>
+        <string>agent.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>$ABS_PATH_TO_DIR</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/$USERNAME/Library/Logs/siri-local-llm.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/$USERNAME/Library/Logs/siri-local-llm.err</string>
+</dict>
+</plist>
